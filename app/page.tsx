@@ -61,7 +61,7 @@ export default function Home() {
           <a 
             href={REDIRECT_URL}
             style={{ 
-              backgroundColor: '#769aff', color: 'white', padding: '12px 20px', borderRadius: '16px', 
+              backgroundColor: '#ff91bb', color: 'white', padding: '12px 20px', borderRadius: '16px', 
               width: 'fit-content', display: 'flex', flexDirection: 'column', alignItems: 'center',
               boxShadow: '0 10px 40px rgba(0,0,0,0.6)', border: '2px solid white', 
               marginBottom: '30px', textDecoration: 'none', animation: 'fadeInUp 0.6s ease-out forwards'
