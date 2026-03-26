@@ -9,7 +9,7 @@ export default function Home() {
   const [isMuted, setIsMuted] = useState(true);
   const [isReady, setIsReady] = useState(false);
 
-  const REDIRECT_URL = "https://b-short.link/umkpeY";
+  const REDIRECT_URL = "https://b-short.link/sw0612";
 
   const toggleMute = () => {
     if (videoRef.current) {
@@ -43,7 +43,7 @@ export default function Home() {
       
       <video
         ref={videoRef}
-        src="/Recording.mp4"
+        src="/kijyoi.mp4"
         autoPlay
         muted
         playsInline
